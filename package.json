@@ -1,0 +1,22 @@
+{
+  "name": "pretext-person-silhouette",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@chenglou/pretext": "0.0.3",
+    "@mediapipe/tasks-vision": "0.10.34"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "6.0.2",
+    "vite": "8.0.3",
+    "vitest": "4.1.2"
+  }
+}
